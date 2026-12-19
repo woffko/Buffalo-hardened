@@ -1,0 +1,60 @@
+partition 1, session mode 1: public
+    12 checks passed, 0 failed
+partition 1, session mode 1: open
+    56 checks passed, 0 failed
+partition 1, session mode 1: session
+    59 checks passed, 0 failed
+partition 1, session mode 1: upgrade
+    63 checks passed, 0 failed
+partition 1, session mode 1: restore
+    10 checks passed, 0 failed
+partition 1, session mode 1: bootcode
+    7 checks passed, 0 failed
+partition 1, session mode 1: engineering
+    68 checks passed, 0 failed
+partition 1, session mode 1: overflow
+    21 checks passed, 0 failed
+partition 1, session mode 1: sweep
+    vendor: 392 names, 7 requests stopped on missing hardware in emulation (autodos.asp, autodos.cgi, ip_set.cgi, qos.cgi, qosmapping.cgi, setport.cgi, staticmacfilterdel.cgi)
+    patched: 392 names, 7 requests stopped on missing hardware in emulation (autodos.asp, autodos.cgi, ip_set.cgi, qos.cgi, qosmapping.cgi, setport.cgi, staticmacfilterdel.cgi)
+    patched, served without a session: 291 names (288 scripts, styles and pictures; others: ['', 'login.cgi', 'usrlogin.asp'])
+    33 checks passed, 0 failed
+partition 2, session mode 1: public
+    12 checks passed, 0 failed
+partition 2, session mode 1: open
+    56 checks passed, 0 failed
+partition 2, session mode 1: session
+    59 checks passed, 0 failed
+partition 2, session mode 1: upgrade
+    63 checks passed, 0 failed
+partition 2, session mode 1: restore
+    10 checks passed, 0 failed
+partition 2, session mode 1: bootcode
+    7 checks passed, 0 failed
+partition 2, session mode 1: engineering
+    68 checks passed, 0 failed
+partition 2, session mode 1: overflow
+    21 checks passed, 0 failed
+partition 2, session mode 1: sweep
+    vendor: 392 names, 7 requests stopped on missing hardware in emulation (autodos.asp, autodos.cgi, ip_set.cgi, qos.cgi, qosmapping.cgi, setport.cgi, staticmacfilterdel.cgi)
+    patched: 392 names, 7 requests stopped on missing hardware in emulation (autodos.asp, autodos.cgi, ip_set.cgi, qos.cgi, qosmapping.cgi, setport.cgi, staticmacfilterdel.cgi)
+    patched, served without a session: 291 names (288 scripts, styles and pictures; others: ['', 'login.cgi', 'usrlogin.asp'])
+    33 checks passed, 0 failed
+partition 1, session mode 0: public
+    12 checks passed, 0 failed
+partition 1, session mode 0: open
+    51 checks passed, 0 failed
+partition 1, session mode 0: session
+    57 checks passed, 0 failed
+partition 1, session mode 0: upgrade
+    63 checks passed, 0 failed
+partition 1, session mode 0: restore
+    10 checks passed, 0 failed
+partition 1, session mode 0: bootcode
+    7 checks passed, 0 failed
+partition 1, session mode 0: engineering
+    69 checks passed, 0 failed
+partition 1, session mode 0: overflow
+    21 checks passed, 0 failed
+
+TOTAL: 948 passed, 0 failed

@@ -1,0 +1,7 @@
+configuration backup header test
+    32 checks passed, 0 failed
+uploads between images: 02000608 vendor, 02000608 hardened, 02000620 vendor, 02000620 hardened
+    partition 1: 160 checks passed so far, 0 failed
+    partition 2: 288 checks passed so far, 0 failed
+
+TOTAL: 288 passed, 0 failed

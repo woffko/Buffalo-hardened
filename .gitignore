@@ -1,0 +1,12 @@
+# Everything is local unless it is listed here: the working tree also holds
+# the vendor firmware and build output. The built images are release assets.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/docs/
+!/tools/
+!/tests/
+!/release/
+__pycache__/
+*.pyc

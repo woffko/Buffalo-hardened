@@ -1,0 +1,4 @@
+# For tests/ (the emulator), tools/disasm.py and the --code option of
+# tools/verify_image.py. The builder itself needs only Python 3.
+unicorn==2.1.4
+capstone==5.0.9

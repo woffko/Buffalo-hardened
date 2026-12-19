@@ -1,0 +1,263 @@
+{
+ "revision": "h1",
+ "base_version": "02000608",
+ "cave": 4027870180,
+ "cave_end": 4027870392,
+ "cave_limit": 4027871052,
+ "guard": 4027870180,
+ "query_copy_site": 4027836692,
+ "strcpy": 4027643840,
+ "strlen": 4027643204,
+ "page_handler": 4027775512,
+ "wrappers": {
+  "restore_conf.cgi": {
+   "wrapper": 4027870212,
+   "original": 4027906624
+  },
+  "config_data.bin": {
+   "wrapper": 4027870232,
+   "original": 4027906036
+  },
+  "networktool.result": {
+   "wrapper": 4027870252,
+   "original": 4027889088
+  },
+  "portcfg.json": {
+   "wrapper": 4027870272,
+   "original": 4027856512
+  },
+  "vlanstatus.json": {
+   "wrapper": 4027870292,
+   "original": 4027901472
+  }
+ },
+ "cookie_format": 4027870312,
+ "cookie_format_old": 4028041596,
+ "cookie_got_slot": 328976,
+ "marker": 4027870356,
+ "flag_only": [
+  "fupgrade.cgi",
+  "cablediagnostics_process.asp"
+ ],
+ "wrapped": [
+  "restore_conf.cgi",
+  "config_data.bin",
+  "networktool.result",
+  "portcfg.json",
+  "vlanstatus.json"
+ ],
+ "not_served": [
+  "enginhidlogin.asp",
+  "loginhidden_buffalo.cgi",
+  "logouthidden_buffalo.cgi",
+  "hiddenindex.asp",
+  "hiddenpage.asp",
+  "hiddenheader.asp",
+  "hiddenfooter.asp",
+  "hiddenblank.asp",
+  "bootcode_update.asp",
+  "bootcode_update.cgi",
+  "rstbtntest.asp",
+  "oemcfg.cgi",
+  "hidden_led_check.cgi",
+  "hidden_port_mode_check.cgi",
+  "hidden_rstbtn.cgi",
+  "hidden_rstbtnback.cgi"
+ ],
+ "crc32": "02120bb3",
+ "sum16": "C8BA",
+ "changes": [
+  {
+   "address": 4027870180,
+   "old": "80b58ab000af786039607b687b6100233b617b681b780a2b18d10123fb72ca4b59f803301b68022b09d107f10b030320c64a59f8022011461a46f7f79df9c24b59f8033000221a60002379e17b681b78052b01d0002373e17b69db68002b3dd17b691b69b3f1ff3f38d1b94b59f803301a460023cff270031360b34b59f803301b68002b06d0786839680422fff734ff034655e1ac4b59f8033001221a60ac4b59f803301a68ab4b59f803301a603868a94b59f8033019464ff48052f9f7bef938617b695a69a54b59f803301a60a44b59f80330",
+   "new": "70b504460d460846c8f7aafc800a04d120462946c8f7e2fd70bd0023237070bd0278032a03d0082a01d008f017bfe8f701bf00000278032a03d0082a01d008f0e7bde8f7f7be00000278032a03d0082a01d004f0c3bce8f7edbe00000278032a03d0082a01d0fcf719bde8f7e3be00000278032a03d0082a01d007f0dfbce8f7d9be00005365742d436f6f6b69653a2025733d25733b20706174683d2f3b2053616d65536974653d537472696374000042534d5032302d48415244454e4544206831206261736520303230303036303800000000",
+   "why": "new code and strings (over the bootloader update handler)"
+  },
+  {
+   "address": 269304,
+   "old": "01801000",
+   "new": "01a01000",
+   "why": "fupgrade.cgi: session required"
+  },
+  {
+   "address": 267524,
+   "old": "01000000",
+   "new": "01200000",
+   "why": "cablediagnostics_process.asp: session required"
+  },
+  {
+   "address": 268236,
+   "old": "41fa14f0",
+   "new": "056c14f0",
+   "why": "restore_conf.cgi: handler -> wrapper"
+  },
+  {
+   "address": 268244,
+   "old": "01801000",
+   "new": "01a01000",
+   "why": "restore_conf.cgi: session required"
+  },
+  {
+   "address": 268256,
+   "old": "f5f714f0",
+   "new": "196c14f0",
+   "why": "config_data.bin: handler -> wrapper"
+  },
+  {
+   "address": 268264,
+   "old": "00021200",
+   "new": "00221200",
+   "why": "config_data.bin: session required"
+  },
+  {
+   "address": 270116,
+   "old": "c1b514f0",
+   "new": "2d6c14f0",
+   "why": "networktool.result: handler -> wrapper"
+  },
+  {
+   "address": 270124,
+   "old": "01001000",
+   "new": "01201000",
+   "why": "networktool.result: session required"
+  },
+  {
+   "address": 270156,
+   "old": "813614f0",
+   "new": "416c14f0",
+   "why": "portcfg.json: handler -> wrapper"
+  },
+  {
+   "address": 270164,
+   "old": "01001000",
+   "new": "01201000",
+   "why": "portcfg.json: session required"
+  },
+  {
+   "address": 270176,
+   "old": "21e614f0",
+   "new": "556c14f0",
+   "why": "vlanstatus.json: handler -> wrapper"
+  },
+  {
+   "address": 270184,
+   "old": "01001000",
+   "new": "01201000",
+   "why": "vlanstatus.json: session required"
+  },
+  {
+   "address": 269824,
+   "old": "01000000",
+   "new": "01010000",
+   "why": "enginhidlogin.asp: not served"
+  },
+  {
+   "address": 269864,
+   "old": "00600400",
+   "new": "00610400",
+   "why": "loginhidden_buffalo.cgi: not served"
+  },
+  {
+   "address": 269884,
+   "old": "01601000",
+   "new": "01611000",
+   "why": "logouthidden_buffalo.cgi: not served"
+  },
+  {
+   "address": 269684,
+   "old": "01200000",
+   "new": "01210000",
+   "why": "hiddenindex.asp: not served"
+  },
+  {
+   "address": 269704,
+   "old": "01200000",
+   "new": "01210000",
+   "why": "hiddenpage.asp: not served"
+  },
+  {
+   "address": 269744,
+   "old": "01200000",
+   "new": "01210000",
+   "why": "hiddenheader.asp: not served"
+  },
+  {
+   "address": 269784,
+   "old": "01200000",
+   "new": "01210000",
+   "why": "hiddenfooter.asp: not served"
+  },
+  {
+   "address": 269804,
+   "old": "01200000",
+   "new": "01210000",
+   "why": "hiddenblank.asp: not served"
+  },
+  {
+   "address": 269564,
+   "old": "01200000",
+   "new": "01210000",
+   "why": "bootcode_update.asp: not served"
+  },
+  {
+   "address": 269604,
+   "old": "01801000",
+   "new": "01811000",
+   "why": "bootcode_update.cgi: not served"
+  },
+  {
+   "address": 269904,
+   "old": "01200000",
+   "new": "01210000",
+   "why": "rstbtntest.asp: not served"
+  },
+  {
+   "address": 269624,
+   "old": "00600000",
+   "new": "00610000",
+   "why": "oemcfg.cgi: not served"
+  },
+  {
+   "address": 269644,
+   "old": "00600000",
+   "new": "00610000",
+   "why": "hidden_led_check.cgi: not served"
+  },
+  {
+   "address": 269664,
+   "old": "00600000",
+   "new": "00610000",
+   "why": "hidden_port_mode_check.cgi: not served"
+  },
+  {
+   "address": 269944,
+   "old": "00600000",
+   "new": "00610000",
+   "why": "hidden_rstbtn.cgi: not served"
+  },
+  {
+   "address": 269964,
+   "old": "00600000",
+   "new": "00610000",
+   "why": "hidden_rstbtnback.cgi: not served"
+  },
+  {
+   "address": 269596,
+   "old": "e56b14f0",
+   "new": "00000000",
+   "why": "bootcode_update.cgi: handler removed"
+  },
+  {
+   "address": 4027836692,
+   "old": "d0f754ff",
+   "new": "08f066f9",
+   "why": "query string copy -> length check"
+  },
+  {
+   "address": 328976,
+   "old": "7c0917f0",
+   "new": "686c14f0",
+   "why": "cookie format string -> SameSite=Strict"
+  }
+ ]
+}
